@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "337341814625",
+    "project_id": "tourdulich-3bcb5",
+    "storage_bucket": "tourdulich-3bcb5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:337341814625:android:3f94caeee442cee5009720",
+        "android_client_info": {
+          "package_name": "com.example.do_an_tour_dulich"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "337341814625-86ukdcibet4jcmbsliqv55mdmfd3u11k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.do_an_tour_dulich",
+            "certificate_hash": "1fd383d2aa48bb2092136d8e7a6d1bc7da7fac84"
+          }
+        },
+        {
+          "client_id": "337341814625-051na8t6asdrb3lo3mn02puss9e4elt6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0eHfuP9e0fF6CfZj7hp1coUcOx0CJCyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "337341814625-051na8t6asdrb3lo3mn02puss9e4elt6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
